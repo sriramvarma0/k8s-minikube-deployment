@@ -34,13 +34,13 @@ k8s-task/
 ├── service.yaml             # NodePort service manifest
 ├── README.md                # Documentation
 └── screenshots/             # Process screenshots
-    ├── deployment_service_creation.png
-    ├── pods_list.png
-    ├── services_list.png
-    ├── app_browser.png
-    ├── pods_scaled.png
-    ├── pod_describe.png
-    └── pod_logs.png
+    ├── deployment_service_creation.jpg
+    ├── pods_list.jpg
+    ├── services_list.jpg
+    ├── app_browser.jpg
+    ├── pods_scaled.jpg
+    ├── pod_describe.jpg
+    └── pod_logs.jpg
 ```
 
 ---
@@ -83,7 +83,7 @@ spec:
 kubectl apply -f deployment.yaml
 ```
 
-📷 ![Deployment Creation](screenshots/deployment_service_creation.png)
+📷 ![Deployment Creation](screenshots/deployment_service_creation.jpg)
 
 ### 3️⃣ Create & Apply Service
 
@@ -114,7 +114,7 @@ kubectl apply -f service.yaml
 kubectl get pods
 ```
 
-📷 ![Pods List](screenshots/pods_list.png)
+📷 ![Pods List](screenshots/pods_list.jpg)
 
 ### 5️⃣ Verify Services
 
@@ -122,7 +122,7 @@ kubectl get pods
 kubectl get services
 ```
 
-📷 ![Services List](screenshots/services_list.png)
+📷 ![Services List](screenshots/services_list.jpg)
 
 ### 6️⃣ Access Application
 
@@ -130,7 +130,7 @@ kubectl get services
 minikube service my-app-service
 ```
 
-📷 ![Nginx Browser View](screenshots/app_browser.png)
+📷 ![Nginx Browser View](screenshots/app_browser.jpg)
 
 ### 7️⃣ Scale Deployment
 
@@ -139,7 +139,7 @@ kubectl scale deployment my-app --replicas=4
 kubectl get pods
 ```
 
-📷 ![Scaled Pods](screenshots/pods_scaled.png)
+📷 ![Scaled Pods](screenshots/pods_scaled.jpg)
 
 ### 8️⃣ Describe a Pod
 
@@ -147,7 +147,7 @@ kubectl get pods
 kubectl describe pod <pod-name>
 ```
 
-📷 ![Pod Describe](screenshots/pod_describe.png)
+📷 ![Pod Describe](screenshots/pod_describe.jpg)
 
 ### 9️⃣ View Pod Logs
 
@@ -155,7 +155,7 @@ kubectl describe pod <pod-name>
 kubectl logs <pod-name>
 ```
 
-📷 ![Pod Logs](screenshots/pod_logs.png)
+📷 ![Pod Logs](screenshots/pod_logs.jpg)
 
 ---
 
